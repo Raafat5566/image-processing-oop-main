@@ -1,0 +1,20 @@
+# Data and model artifacts
+image_processing/Numbers_images_dataset/*
+*.zip
+*.pt
+
+# Python caches
+__pycache__/
+image_processing/__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook outputs
+.ipynb_checkpoints/
+
+# Local app folders
+.gradio/
